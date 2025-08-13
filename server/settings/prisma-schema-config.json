@@ -1,0 +1,16 @@
+{
+  "swaggerDocsDir": "src/app/swagger-docs/apis",
+  "skipDefaultName": [
+    "autoincrement",
+    "cuid",
+    "uuid",
+    "now"
+  ],
+  "skipByPropertyValue": {
+    "isUpdatedAt": true
+  },
+  "skipFields": [],
+  "generateSwaggerDocsOnly": false,
+  "generateEndpoints": true,
+  "generatePhpClasses": true
+}

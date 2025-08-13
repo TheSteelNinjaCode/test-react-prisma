@@ -1,0 +1,19 @@
+{
+  "projectName": "server",
+  "projectRootPath": "C:\\xampp\\htdocs\\projects\\prisma-php\\posts\\test-react-prisma\\server",
+  "phpEnvironment": "XAMPP",
+  "phpRootPathExe": "C:\\xampp\\php\\php.exe",
+  "bsTarget": "http://localhost/projects/prisma-php/posts/test-react-prisma/server/",
+  "bsPathRewrite": {
+    "^/": "/projects/prisma-php/posts/test-react-prisma/server/"
+  },
+  "backendOnly": true,
+  "swaggerDocs": true,
+  "tailwindcss": false,
+  "websocket": false,
+  "mcp": false,
+  "prisma": true,
+  "docker": false,
+  "version": "3.6.2",
+  "excludeFiles": []
+}
